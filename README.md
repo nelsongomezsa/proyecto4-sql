@@ -2,7 +2,7 @@
 
 ![SQL](https://img.shields.io/badge/SQL-PostgreSQL-336791?logo=postgresql&logoColor=white)
 
-> **English summary:** SQL queries on the Postgres Pro flight-bookings demo database: filters, joins across flights, routes and aircraft (including joins on validity periods), grouping with `HAVING` and interval arithmetic. Project for the Master's in Data & Analytics.
+> **English summary:** SQL queries on the Postgres Pro flight-bookings demo database: filters, joins across flights, routes and aircraft (including joins on validity periods), grouping with `HAVING` and interval arithmetic. Project from the first year of the Master's in Cybersecurity.
 
 Consultas SQL sobre la base de datos demo de Postgres Pro, la de reservas de
 vuelos (versión ligera, `demo-20250901-3m.sql`). Todo está en un solo
